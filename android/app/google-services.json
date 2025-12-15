@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "396044178296",
+    "firebase_url": "https://maelect4-2961b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "maelect4-2961b",
+    "storage_bucket": "maelect4-2961b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396044178296:android:fc2824b569be291bec2e8d",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU4PCseRDFsPOQ93C2kDQte2tiJ3ytHI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396044178296:android:32a3704adc269811ec2e8d",
+        "android_client_info": {
+          "package_name": "com.example.firebase_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU4PCseRDFsPOQ93C2kDQte2tiJ3ytHI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396044178296:android:781b7feee889e375ec2e8d",
+        "android_client_info": {
+          "package_name": "com.example.meals_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU4PCseRDFsPOQ93C2kDQte2tiJ3ytHI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396044178296:android:8bf7f75ada6b5d09ec2e8d",
+        "android_client_info": {
+          "package_name": "com.flutterflow.finwallet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU4PCseRDFsPOQ93C2kDQte2tiJ3ytHI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396044178296:android:12f09a26661e165dec2e8d",
+        "android_client_info": {
+          "package_name": "com.mycompany.medhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU4PCseRDFsPOQ93C2kDQte2tiJ3ytHI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
